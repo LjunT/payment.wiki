@@ -16,3 +16,5 @@
 
 ## 微信支付v2版本：[微信支付v2版本](https://github.com/LjunT/payment/wiki/%E5%BE%AE%E4%BF%A1%E6%94%AF%E4%BB%98v2%E6%8E%A5%E5%8F%A3%E4%BD%BF%E7%94%A8)
 
+## 微信支付v3版本：[微信支付v3版本](https://github.com/LjunT/payment/wiki/%E5%BE%AE%E4%BF%A1%E6%94%AF%E4%BB%98v3%E6%8E%A5%E5%8F%A3%E4%BD%BF%E7%94%A8)
+
