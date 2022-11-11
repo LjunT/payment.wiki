@@ -1,4 +1,4 @@
-# 使用文档
+# 引言
 `本项目由个人兴趣创建，目前或许有许多bug，未进行完全测试，也欢迎大家参与贡献，集成更多的支付方式`
 
 目前已集成：
@@ -17,10 +17,10 @@
         <version>1.0.1</version>
     </dependency>
 
-# 使用文档
-#### [微信支付v2版本使用文档](https://github.com/LjunT/payment/wiki/%E5%BE%AE%E4%BF%A1%E6%94%AF%E4%BB%98v2%E4%BD%BF%E7%94%A8%E6%96%87%E6%A1%A3)
-#### [微信付款v2版本使用文档](https://github.com/LjunT/payment/wiki/%E5%BE%AE%E4%BF%A1%E4%BB%98%E6%AC%BEv2%E4%BD%BF%E7%94%A8%E6%96%87%E6%A1%A3)
-#### [微信支付v3版本使用文档](https://github.com/LjunT/payment/wiki/%E5%BE%AE%E4%BF%A1%E6%94%AF%E4%BB%98v3%E4%BD%BF%E7%94%A8%E6%96%87%E6%A1%A3)
+# 快捷链接
+#### [微信支付v2版本使用文档](https://github.com/LjunT/payment/wiki#%E5%BE%AE%E4%BF%A1%E6%94%AF%E4%BB%98v2%E6%8E%A5%E5%8F%A3%E4%BD%BF%E7%94%A8)
+#### [微信付款v2版本使用文档](https://github.com/LjunT/payment/wiki#%E5%BE%AE%E4%BF%A1%E4%BB%98%E6%AC%BEv2%E7%89%88%E6%9C%AC%E4%BD%BF%E7%94%A8)
+#### [微信支付v3版本使用文档](https://github.com/LjunT/payment/wiki#%E5%BE%AE%E4%BF%A1%E6%94%AF%E4%BB%98v3%E7%89%88%E6%9C%AC%E4%BD%BF%E7%94%A8)
 
 ## 微信支付v2接口使用：
 
