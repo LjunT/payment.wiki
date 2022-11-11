@@ -5,9 +5,9 @@
 * 微信支付v2版本
 * 微信支付v3版本
 
-## 使用方式：
+# 使用方式：
 
-### 加入gav坐标
+## 加入gav坐标
 
 
 
@@ -18,13 +18,13 @@
     </dependency>
 
 # 快捷链接
-#### [微信支付v2版本使用文档](https://github.com/LjunT/payment/wiki#%E5%BE%AE%E4%BF%A1%E6%94%AF%E4%BB%98v2%E6%8E%A5%E5%8F%A3%E4%BD%BF%E7%94%A8)
-#### [微信付款v2版本使用文档](https://github.com/LjunT/payment/wiki#%E5%BE%AE%E4%BF%A1%E4%BB%98%E6%AC%BEv2%E7%89%88%E6%9C%AC%E4%BD%BF%E7%94%A8)
-#### [微信支付v3版本使用文档](https://github.com/LjunT/payment/wiki#%E5%BE%AE%E4%BF%A1%E6%94%AF%E4%BB%98v3%E7%89%88%E6%9C%AC%E4%BD%BF%E7%94%A8)
+## [微信支付v2版本使用文档](https://github.com/LjunT/payment/wiki#%E5%BE%AE%E4%BF%A1%E6%94%AF%E4%BB%98v2%E6%8E%A5%E5%8F%A3%E4%BD%BF%E7%94%A8)
+## [微信付款v2版本使用文档](https://github.com/LjunT/payment/wiki#%E5%BE%AE%E4%BF%A1%E4%BB%98%E6%AC%BEv2%E7%89%88%E6%9C%AC%E4%BD%BF%E7%94%A8)
+## [微信支付v3版本使用文档](https://github.com/LjunT/payment/wiki#%E5%BE%AE%E4%BF%A1%E6%94%AF%E4%BB%98v3%E7%89%88%E6%9C%AC%E4%BD%BF%E7%94%A8)
 
-## 微信支付v2接口使用：
+# 微信支付v2接口使用：
 
-### 在yml配置文件中配置商户号信息：
+## 在yml配置文件中配置商户号信息：
     payment:
       wxpay:
         v2:
@@ -37,7 +37,7 @@
           #API证书路径
           cert-path: C:/Users/xxx/Desktop/xxx/apiclient_cert.p12
 
-### 在使用微信支付位置导入bean
+## 在使用微信支付位置导入bean
       @Autowired
       private WxPayV2 wxPayV2;
 
@@ -85,9 +85,9 @@ selectRefundOrderBo：查询退款订单参数 同微信查询退款订单参数
 
 [查询退款](https://pay.weixin.qq.com/wiki/doc/api/jsapi.php?chapter=9_5)
 
-## 微信付款v2版本使用：
+# 微信付款v2版本使用：
 
-### 在yml配置文件中配置商户号信息：
+## 在yml配置文件中配置商户号信息：
      payment:
        wxpay:
          v2:
@@ -100,11 +100,11 @@ selectRefundOrderBo：查询退款订单参数 同微信查询退款订单参数
            #API证书路径
            cert-path: C:/Users/xxx/Desktop/xxx/apiclient_cert.p12
 
-### 在使用微信付款的地方注入bean
+## 在使用微信付款的地方注入bean
      @Autowired
      private WxTransferV2 wxTransferV2;
 
-### 微信付款方法
+## 微信付款方法
 #### 企业付款到零钱
      transfer(TransferPersonalBo transferPersonalBo)
 TransferPersonalBo：微信付款到个人参数
@@ -116,9 +116,9 @@ partnerTradeNo：付款订单号
 
 [企业付款到零钱查询](https://pay.weixin.qq.com/wiki/doc/api/tools/mch_pay.php?chapter=14_3)
 
-## 微信支付v3版本使用：
+# 微信支付v3版本使用：
 
-### 在yml中配置如下信息：
+## 在yml中配置如下信息：
     payment:
       wxpay:
         v3:
@@ -133,12 +133,12 @@ partnerTradeNo：付款订单号
           #pem证书私钥地址
           private-key-path: C:/cert/apiclient_key.pem
 
-### 在使用微信支付位置注入bean
+## 在使用微信支付位置注入bean
      @Autowired
      private WxPayV3 wxPayV3;
 
-### 方法：
-#### 下单
+## 支付方法：
+### 下单
      v3PayGet(String url, WxPayRequestBo wxPayRequestBo)
   url:  WxPayV3Content类中各种支付方式路径  如JSAPI支付:  WxPayV3Content.V3_JSAPI_PAY_URL
 
@@ -146,13 +146,13 @@ WxPayRequestBo：同微信下单参数
 
 [JSAPI下单](https://pay.weixin.qq.com/wiki/doc/apiv3/apis/chapter3_1_1.shtml)
 
-#### 调起支付
+### 调起支付
      wxTuneUp(String prepayId)
 prepayId： 微信下单成功后返回的支付标识
 
 [JSAPI调起支付](https://pay.weixin.qq.com/wiki/doc/apiv3/apis/chapter3_1_4.shtml)
 
-#### 支付回调处理
+### 支付回调处理
      notify(HttpServletRequest request, HttpServletResponse response)
 request： 微信请求request
 
@@ -160,7 +160,7 @@ response： 微信请求response
 
 [支付结果通知](https://pay.weixin.qq.com/wiki/doc/apiv3/apis/chapter3_1_5.shtml)
 
-#### 查询订单
+### 查询订单
      selectOrder(String transactionId,String out_trade_no)
 transactionId： 微信流水号
 
@@ -168,7 +168,7 @@ out_trade_no： 商户订单号
 
 [查询订单](https://pay.weixin.qq.com/wiki/doc/apiv3/apis/chapter3_1_2.shtml)
 
-#### 关闭订单
+### 关闭订单
      closeOrder(String out_trade_no)
 out_trade_no： 商户订单号
 
